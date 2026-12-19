@@ -1,0 +1,23 @@
+{
+  "name": "太虚修仙录",
+  "short_name": "太虚修仙录",
+  "description": "网页修仙小游戏《太虚修仙录》",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#2f2b24",
+  "theme_color": "#2f2b24",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
